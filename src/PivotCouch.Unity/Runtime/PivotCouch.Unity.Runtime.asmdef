@@ -1,0 +1,16 @@
+{
+    "name": "PivotCouch.Unity.Runtime",
+    "rootNamespace": "PivotCouch.Unity.Runtime",
+    "references": [
+        "PivotCouch.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "loadPreloadedAssemblies": false,
+    "versionDefines": [],
+    "noEngineReferences": false
+}

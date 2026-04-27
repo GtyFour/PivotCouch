@@ -1,0 +1,16 @@
+<Project Sdk="Godot.NET.Sdk/4.0.0">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AssemblyName>PivotCouch.Godot</AssemblyName>
+    <RootNamespace>PivotCouch.Godot</RootNamespace>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PivotCouch.Core\PivotCouch.Core.csproj" />
+  </ItemGroup>
+
+</Project>
